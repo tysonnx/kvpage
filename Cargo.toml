@@ -1,0 +1,20 @@
+[package]
+name = "kvpage"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "kvpage-server"
+path = "src/bin/kvpage_server.rs"
+
+[[bin]]
+name = "kvpage-bench"
+path = "src/bin/kvpage_bench.rs"
+
+[dependencies]
+
+[dev-dependencies]
